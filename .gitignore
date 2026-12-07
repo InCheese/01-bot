@@ -2,3 +2,4 @@ token.mjs
 .DS_Store
 node_modules/
 webhookSecret.mjs
+weatherToken.mjs
